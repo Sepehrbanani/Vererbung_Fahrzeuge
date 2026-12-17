@@ -18,3 +18,9 @@ meinLaster.Fahren();
 
 // Eigene Methode von LKW
 meinLaster.Beladen(15);
+
+//Motorrad erstellen
+Motorrad meinMotorrad = new Motorrad("Gold", 240, 120);
+
+// Eigene Methode von Motorrad
+meinMotorrad.WheelieMachen();
